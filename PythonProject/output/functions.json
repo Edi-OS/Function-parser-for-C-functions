@@ -1,0 +1,528 @@
+[
+    {
+        "file": "C:\\Users\\oprea\\Desktop\\PythonProject\\TestC\\lmao.c",
+        "functions": [
+            {
+                "return_type": "void",
+                "name": "sayHello",
+                "params": []
+            },
+            {
+                "return_type": "static void",
+                "name": "printNumber",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "static const int",
+                "name": "square",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "x"
+                    }
+                ]
+            },
+            {
+                "return_type": "void",
+                "name": "sayHello",
+                "params": []
+            },
+            {
+                "return_type": "static void",
+                "name": "printNumber",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "static const int",
+                "name": "square",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "x"
+                    }
+                ]
+            },
+            {
+                "return_type": "float",
+                "name": "average",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "a"
+                    },
+                    {
+                        "type": "int",
+                        "name": "b"
+                    }
+                ]
+            },
+            {
+                "return_type": "char",
+                "name": "getFirstChar",
+                "params": [
+                    {
+                        "raw": "const char *text"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "factorial",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "return n *",
+                "name": "factorial",
+                "params": [
+                    {
+                        "raw": "n - 1"
+                    }
+                ]
+            },
+            {
+                "return_type": "void",
+                "name": "increment",
+                "params": [
+                    {
+                        "raw": "int *x"
+                    }
+                ]
+            },
+            {
+                "return_type": "bool",
+                "name": "isEven",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "sumArray",
+                "params": [
+                    {
+                        "raw": "int arr[]"
+                    },
+                    {
+                        "type": "int",
+                        "name": "len"
+                    }
+                ]
+            },
+            {
+                "return_type": "const char*",
+                "name": "greet",
+                "params": [
+                    {
+                        "raw": "const char *name"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "main",
+                "params": []
+            }
+        ]
+    },
+    {
+        "file": "C:\\Users\\oprea\\Desktop\\PythonProject\\TestC\\lmao1.c",
+        "functions": [
+            {
+                "return_type": "void",
+                "name": "sayHello",
+                "params": []
+            },
+            {
+                "return_type": "void",
+                "name": "printNumber",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "square",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "x"
+                    }
+                ]
+            },
+            {
+                "return_type": "float",
+                "name": "average",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "a"
+                    },
+                    {
+                        "type": "int",
+                        "name": "b"
+                    }
+                ]
+            },
+            {
+                "return_type": "char",
+                "name": "getFirstChar",
+                "params": [
+                    {
+                        "raw": "const char *text"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "factorial",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "return n *",
+                "name": "factorial",
+                "params": [
+                    {
+                        "raw": "n - 1"
+                    }
+                ]
+            },
+            {
+                "return_type": "void",
+                "name": "increment",
+                "params": [
+                    {
+                        "raw": "int *x"
+                    }
+                ]
+            },
+            {
+                "return_type": "bool",
+                "name": "isEven",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "sumArray",
+                "params": [
+                    {
+                        "raw": "int arr[]"
+                    },
+                    {
+                        "type": "int",
+                        "name": "len"
+                    }
+                ]
+            },
+            {
+                "return_type": "const char*",
+                "name": "greet",
+                "params": [
+                    {
+                        "raw": "const char *name"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "main",
+                "params": []
+            }
+        ]
+    },
+    {
+        "file": "C:\\Users\\oprea\\Desktop\\PythonProject\\TestC\\lmao2.c",
+        "functions": [
+            {
+                "return_type": "void",
+                "name": "sayHello",
+                "params": []
+            },
+            {
+                "return_type": "int*",
+                "name": "findMax",
+                "params": [
+                    {
+                        "type": "int*",
+                        "name": "arr"
+                    },
+                    {
+                        "type": "int",
+                        "name": "len"
+                    }
+                ]
+            },
+            {
+                "return_type": "const char*",
+                "name": "greet",
+                "params": [
+                    {
+                        "type": "const char*",
+                        "name": "name"
+                    }
+                ]
+            },
+            {
+                "return_type": "static void",
+                "name": "printNumber",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "float",
+                "name": "average",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "a"
+                    },
+                    {
+                        "type": "int",
+                        "name": "b"
+                    }
+                ]
+            },
+            {
+                "return_type": "void",
+                "name": "sayHello",
+                "params": []
+            },
+            {
+                "return_type": "int*",
+                "name": "findMax",
+                "params": [
+                    {
+                        "type": "int*",
+                        "name": "arr"
+                    },
+                    {
+                        "type": "int",
+                        "name": "len"
+                    }
+                ]
+            },
+            {
+                "return_type": "const char*",
+                "name": "greet",
+                "params": [
+                    {
+                        "type": "const char*",
+                        "name": "name"
+                    }
+                ]
+            },
+            {
+                "return_type": "static void",
+                "name": "printNumber",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "float",
+                "name": "average",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "a"
+                    },
+                    {
+                        "type": "int",
+                        "name": "b"
+                    }
+                ]
+            },
+            {
+                "return_type": "void",
+                "name": "increment",
+                "params": [
+                    {
+                        "raw": "int *x"
+                    }
+                ]
+            },
+            {
+                "return_type": "bool",
+                "name": "isEven",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "main",
+                "params": []
+            }
+        ]
+    },
+    {
+        "file": "C:\\Users\\oprea\\Desktop\\PythonProject\\TestC\\Dir\\lmao3.c",
+        "functions": []
+    },
+    {
+        "file": "C:\\Users\\oprea\\Desktop\\PythonProject\\TestC\\Dir\\lmao4.c",
+        "functions": []
+    },
+    {
+        "file": "C:\\Users\\oprea\\Desktop\\PythonProject\\TestC\\Dir\\Dir2\\lmao5.c",
+        "functions": []
+    },
+    {
+        "file": "C:\\Users\\oprea\\Desktop\\PythonProject\\TestC\\Dir\\Dir2\\lmao6.c",
+        "functions": [
+            {
+                "return_type": "void",
+                "name": "sayHello",
+                "params": []
+            },
+            {
+                "return_type": "void",
+                "name": "printNumber",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "square",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "x"
+                    }
+                ]
+            },
+            {
+                "return_type": "float",
+                "name": "average",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "a"
+                    },
+                    {
+                        "type": "int",
+                        "name": "b"
+                    }
+                ]
+            },
+            {
+                "return_type": "char",
+                "name": "getFirstChar",
+                "params": [
+                    {
+                        "raw": "const char *text"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "factorial",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "return n *",
+                "name": "factorial",
+                "params": [
+                    {
+                        "raw": "n - 1"
+                    }
+                ]
+            },
+            {
+                "return_type": "void",
+                "name": "increment",
+                "params": [
+                    {
+                        "raw": "int *x"
+                    }
+                ]
+            },
+            {
+                "return_type": "bool",
+                "name": "isEven",
+                "params": [
+                    {
+                        "type": "int",
+                        "name": "n"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "sumArray",
+                "params": [
+                    {
+                        "raw": "int arr[]"
+                    },
+                    {
+                        "type": "int",
+                        "name": "len"
+                    }
+                ]
+            },
+            {
+                "return_type": "const char*",
+                "name": "greet",
+                "params": [
+                    {
+                        "raw": "const char *name"
+                    }
+                ]
+            },
+            {
+                "return_type": "int",
+                "name": "main",
+                "params": []
+            }
+        ]
+    }
+]
